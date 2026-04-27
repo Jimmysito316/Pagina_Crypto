@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Michel Vazquez | Portafolio Criptografía</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* Estilos adicionales para el modal de la llave */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.8);
+        }
+        .modal-content {
+            background-color: #fefefe;
+            margin: 10% auto;
+            padding: 20px;
+            border-radius: 10px;
+            width: 80%;
+            max-width: 700px;
+            text-align: left;
+        }
+        .key-box {
+            background: #2d2d2d;
+            color: #51ff00;
+            padding: 15px;
+            border-radius: 5px;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 12px;
+            word-break: break-all;
+            white-space: pre-wrap;
+            max-height: 300px;
+            overflow-y: auto;
+            margin-top: 10px;
+        }
+        .close-btn {
+            color: #aaa;
+            float: right;
+            font-size: 28px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        .close-btn:hover { color: black; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#academico">Trayectoria</a></li>
+                <li><a href="#hobbies">Hobbies</a></li>
+                <li><a href="#cripto">Criptografía</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="card">
+            <div class="profile-header">
+                <img src="image.png" alt="Michel Vazquez Hernandez" class="profile-pic">
+                <h1>Michel Vazquez Hernandez</h1>
+                <p class="subtitle">Ingeniería en Sistemas Computacionales | ESCOM IPN</p>
+                <div class="social-buttons">
+                    <a href="mailto:micheelvazquezhdz@gmail.com" class="btn"><i class="fas fa-envelope"></i> Email</a>
+                    <a href="#" class="btn"><i class="fab fa-github"></i> GitHub</a>
+                    <a href="#" class="btn"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="academico" class="card">
+            <h2><i class="fas fa-graduation-cap"></i> Formación Académica</h2>
+            <div class="timeline">
+                <div class="edu-item">
+                    <h4>ESCOM - Instituto Politécnico Nacional</h4>
+                    <p>Ingeniería en Sistemas Computacionales (Actual)</p>
+                </div>
+                <div class="edu-item">
+                    <h4>Escuela Nacional Preparatoria 5 "José Vasconcelos"</h4>
+                    <p>Bachillerato - UNAM</p>
+                </div>
+                <div class="edu-item">
+                    <h4>Jaime Torres Bodet</h4>
+                    <p>Educación Secundaria</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="hobbies" class="card">
+            <h2><i class="fas fa-heart"></i> Hobbies y Pasiones</h2>
+            <div class="gallery">
+                <div class="hobby-item">
+                    <i class="fas fa-chess-knight fa-2x"></i>
+                    <img src="ajedrez.png" alt="Ajedrez">
+                    <p><strong>Ajedrez:</strong> Estrategia y concentración en cada movimiento.</p>
+                </div>
+                <div class="hobby-item">
+                    <i class="fas fa-camera-retro fa-2x"></i>
+                    <img src="paisaje.jpg" alt="Paisajes">
+                    <p><strong>Fotografía:</strong> Capturando la belleza de los paisajes naturales.</p>
+                </div>
+                <div class="hobby-item">
+                    <i class="fas fa-gamepad fa-2x"></i>
+                    <img src="videojuego.jpg" alt="Videojuegos">
+                    <p><strong>Gaming & Futbol:</strong> Competencia y trabajo en equipo.</p>
+                </div>
+            </div>
+            
+            <div class="video-section">
+                <h3><i class="fas fa-video"></i> Actividades Extra</h3>
+                <div class="video-grid">
+                    <div class="vid-container">
+                        <video controls><source src="VIDEO1.mp4" type="video/mp4"></video>
+                        <p>Pasion por los animales</p>
+                    </div>
+                    <div class="vid-container">
+                        <video controls><source src="VIDEO2.mp4" type="video/mp4"></video>
+                        <p>Momentos de viajes</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="cripto" class="card">
+            <h2><i class="fas fa-user-shield"></i> Selected Topics in Cryptography</h2>
+            
+            <div class="pgp-presentation">
+                <h3>Video: Fundamentos de PGP</h3>
+                <video controls class="main-video"><source src="video3.mp4"></video>
+                <p class="video-desc">Explicación técnica de 3-5 minutos sobre la privacidad bastante buena.</p>
+            </div>
+
+            <div class="crypto-info">
+                <h3>Personaje Destacado: Whitfield Diffie</h3>
+                <p>
+                    Criptógrafo estadounidense y uno de los pioneros de la criptografía de clave pública. 
+                    Junto a Martin Hellman, publicó en 1976 "New Directions in Cryptography", 
+                    sentando las bases para lo que hoy conocemos como el intercambio de llaves Diffie-Hellman 
+                    y permitiendo el desarrollo de algoritmos como RSA y el próximo a implementar: <strong>ECDSA</strong>.
+                </p>
+            </div>
+        </section>
+
+        <section class="card download-section">
+            <div class="flex-center">
+                <a href="CV_CRIPTO.pdf" class="btn-main" download>
+                    <i class="fas fa-file-pdf"></i> Descargar CV
+                </a>
+                <button onclick="openModal()" class="btn-main" style="cursor: pointer; border: none;">
+                    <i class="fas fa-key"></i> Mi Llave Pública (RSA 4096)
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <div id="keyModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <h3>Mi Llave Pública SSH</h3>
+            <p style="color: #666; font-size: 0.9em;">Copia este texto para enviarme mensajes cifrados o acceso seguro:</p>
+            <div class="key-box">ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQDUy79Gl01aVpqW7kl4ky9Sil2P8d0XVl6p4h8KmBhwKfXON2qemIFN9sBSrS+xSxlG5gTZcmD7U8GO+/TwS8MyFu4L/bCsvkqbJJ56iddvAD0Yy0wX6DuLax195CVSoyJtVDY2wn0koEctGT/Ydi+tXsB/toe12VUNvpctrwJMgktRoRh0kVZ/uOB7xnloDdUNR72N61csCL4MfHKAJRKn8Hytya3QfVUZxL+2h2Emkx8cKOrFj8ZNRmGTqtkLzMK6i+zeprtGpGsLrZiZWYani2Ve22rfaGgMnzhOLMBKw4LoOCDWqoOQsprvEJOMR2xuRztDedh0tquFfVDPEGzgqqefFbNTu6hC7piaQMCUKZrmlGxl7BaoYTT7lW/+VQ+YBOq47l8F+NBzpefSyTrl0k+slWHOZ/hP1LmnikYur+tKQ2uAursVv1UI8fJfilJyEA1Up8kEQlfDaJLittAeWuEEjd6M9pAymVEv0tmezzkPKrDxSYqkSx/5cWDNKFzxFf/93R08YDguoamyRinNlE9Cx1bbfylBUA98n0gasopt3JJ/05+Su/zyiCc6H98PAFeaM6RJ/rz60r2dYrTcqfIGbnQuKuxgjcg5zfurvqr62I5OLPpIdktyZa4Wx2I0iXbxMCBpldMq3TsXbzl1oJjfafbvwFv+MeBXb7An8w== micha@LAPTOP_HUAWEI14</div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 - Michel Vazquez Hernandez - ESCOM</p>
+    </footer>
+
+    <script>
+        function openModal() { document.getElementById("keyModal").style.display = "block"; }
+        function closeModal() { document.getElementById("keyModal").style.display = "none"; }
+        window.onclick = function(event) {
+            let modal = document.getElementById("keyModal");
+            if (event.target == modal) { modal.style.display = "none"; }
+        }
+    </script>
+
+</body>
+</html>
